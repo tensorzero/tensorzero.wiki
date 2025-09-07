@@ -1,1 +1,1 @@
-Welcome to the tensorzero wiki!
+See the sidebar → 
